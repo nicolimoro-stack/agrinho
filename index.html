@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoAgro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🌱 EcoAgro</h1>
+<p>Agro Forte, Futuro Sustentável</p>
+</header>
+
+<div class="container">
+
+<section class="card">
+
+<h2>💧 Calculadora de Água</h2>
+
+<label>Área Plantada (hectares)</label>
+<input type="number" id="area">
+
+<label>Horas de irrigação por dia</label>
+<input type="number" id="horas">
+
+<button onclick="calcularAgua()">Calcular</button>
+
+<div id="resultadoAgua"></div>
+
+</section>
+
+<section class="card">
+
+<h2>♻️ Checklist Sustentável</h2>
+
+<label><input type="checkbox" class="check"> Possui mata ciliar</label>
+
+<label><input type="checkbox" class="check"> Usa irrigação por gotejamento</label>
+
+<label><input type="checkbox" class="check"> Faz coleta seletiva</label>
+
+<label><input type="checkbox" class="check"> Faz rotação de culturas</label>
+
+<label><input type="checkbox" class="check"> Possui compostagem</label>
+
+<button onclick="calcularIndice()">Calcular Índice</button>
+
+<div id="resultadoIndice"></div>
+
+</section>
+
+<section class="card">
+
+<h2>💡 Dicas</h2>
+
+<div id="dicas">
+
+Preencha os dados para receber recomendações.
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+Projeto EcoAgro © 2026
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
